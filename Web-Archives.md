@@ -17,3 +17,11 @@ In 2005, the I.A. (Internet Archive) started a program with the end goal of digi
 The Association of American Publishers (AAP) under four of its publisher members, Hachette Book Group, HarperCollins Publishers, John WIley and Sons, and Penguin Random House filed suit against the Internet Archive on June 1, 2020. The suit explains that the I.A. conducts copyright infringement on a large scale. The I.A. is engaging in illegal mass scanning and administering of literary works that are being offered to the public for free. Authors aren’t receiving any payment for the mass distribution of their works, so they are upset. Numerous suits have been filed against the I.A. since this as well, but nothing has happened to the I.A. Even the Internet Archive themselves have admitted to publicly offering 1.3 million copyrighted books. Once a book on their website has been filed against due to copyright infringement, the I.A. staff attempt to remove it. The I.A. claims to be a library, but no public library takes books without paying for them, except for the Internet Archive. This is still an ongoing issue today.
 ### Wayback Machine: 
 The Wayback Machine is the most used web archive search tool. The Wayback Machine allows users to view the history of web addresses. Simply type whatever web address you want to know the history of in the [search bar](https://web.archive.org/). If you click on a link on an older website, it might redirect you to a blank page with the option to select another date of time when the website was captured or documented. Sometimes links will work and send you to another page that was documented around the same date as the previous page.
+## References 
+About the Internet Archive. Internet Archive: About IA. (n.d.). Retrieved November 21, 2022, from https://archive.org/about/
+  
+Internet archive continues to harm authors. Copyright Alliance. (2022, August 17). Retrieved November 21, 2022, from https://copyrightalliance.org/trending-topics/internet-archive-harms-authors/
+  
+Internet archive: Wayback Machine. (n.d.). Retrieved November 29, 2022, from https://archive.org/web/ 
+
+Web archiving. IIPC. (2022, September 8). Retrieved November 21, 2022, from https://netpreserve.org/web-archiving/
