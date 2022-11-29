@@ -1,4 +1,3 @@
-### IN PROGRESS...
 # Web Archives  
 ## Introduction:  
 The internet is constantly changing and new information is always being added to it, so in order to preserve content for future use, it is crucial that the World Wide Web (www) is documented in real time. Now this is where web archives come in. Web archives serve the purpose of historical documentation for the World Wide Web (www). Documenting the entire W.W.W. is impossible, so people who work on the archive have to choose the most important sites to capture.
