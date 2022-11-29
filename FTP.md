@@ -1,6 +1,6 @@
-## File Transfer Protocol (FTP) 
+# File Transfer Protocol (FTP) 
 
-### Introduction: 
+## Introduction: 
 FTP has been removed from Google Chrome and Mozilla Firefox as of 2021. There were many reasons for this; security issues, clunky interfaces, and improved versions of FTP. Security issues were a big problem. FTP doesn’t have any built-in encryption, like HTTPS does. So there were a lot of opportunities for cyber criminals to prowl in traffic . Without any encryption, FTP would leave you vulnerable to viruses, worms, trojans, ransomware, spyware, and adware. HTTPS can perform the same operation that FTP can, but it's a lot safer. It has encryption so it is more secure. FTP is still used, but usually only in-network behind the scenes work such as banking services.    
 
 When there is a FTP interaction, there needs to be a remote host (usually a server, has the files) and a local host (often referred to as the client, requesting the files). Both hosts need to be connected to the same network for FTP to work. In order for a successful FTP interaction, the server that has the files needs to be set up to run FTP. The local host needs to have FTP software already installed on the computer. 
