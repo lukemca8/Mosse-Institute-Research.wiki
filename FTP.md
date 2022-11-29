@@ -5,7 +5,7 @@ FTP has been removed from Google Chrome and Mozilla Firefox as of 2021. There we
 
 When there is a FTP interaction, there needs to be a remote host (usually a server, has the files) and a local host (often referred to as the client, requesting the files). Both hosts need to be connected to the same network for FTP to work. In order for a successful FTP interaction, the server that has the files needs to be set up to run FTP. The local host needs to have FTP software already installed on the computer. 
 
-### Technicalities:   
+## Technicalities:   
 FTP uses a client-server protocol that needs two channels to communicate between the client and the server. To connect to the FTP server, a user will have to log into a FTP server, or sometimes the server will run on a model known as [anonymous FTP](https://www.ibm.com/docs/en/i/7.2?topic=i-configuring-anonymous-ftp) that doesn’t need an ID or password. Anonymous FTP is risky due to security issues and is not an often used FTP. Once the client is logged onto the FTP server, the client and server can begin communication. Communication is done via two channels, a command and data channel. 
 
 The command channel allows the client to request which files they want. The data channel is used to actually transfer the files from the server to the client. Port 21 and port 20 are used for these two channels, respectively. Using the command channel, the client requests to download a file. If authorized, the server will then send the data requested to the client through the data channel. Other uses of FTP include uploading, deleting, renaming, and moving files on the server, which can all be done through ports 21 and 20.
@@ -14,7 +14,7 @@ The command channel allows the client to request which files they want. The data
 ### Active and Passive Mode:
 A FTP server can be put into two different modes by an admin. Active mode and passive mode. Active mode is usually the default mode already activated, simply because it is the original mode for FTP. Passive mode is different from active mode because the client initiates all of the connections. The client will send a PASV signal to the FTP server, after initially connecting to the FTP server, just like in active mode. Then the FTP server will send the client a port number to connect to for the data channel connection. Connection issues due to firewalls are not a problem when using passive mode. The PASV signal allows the client to initiate the data channel connection, which won’t upset any client side firewall. Active mode isn’t used as much as passive mode because it can cause issues if the client machine has a firewall installed. This is due to the fact that the server is initiating connection for the data channel. Although, the use of passive mode can cause complications for the FTP server side firewall.
 
-### References: 
+## References: 
 Bhushan, A. K. (1971, April 1). File transfer protocol. RFC Editor. Retrieved November 2, 2022, from https://www.rfc-editor.org/rfc/rfc114
 
 Chapter 22. FTP. (n.d.). Retrieved November 2, 2022, from https://web.mit.edu/rhel-doc/5/RHEL-5-manual/Deployment_Guide-en-US/ch-ftp.html
