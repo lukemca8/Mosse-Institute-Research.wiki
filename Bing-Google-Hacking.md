@@ -8,15 +8,13 @@ e.g.
 
 Some common advanced google search operators: 
 
-"filetype:" Put the desired file type after "filetype:" to search the web
+"filetype:" Put the desired file type after "filetype:" to search the web for any pages with that specific filetype.
   
-"inurl:" 
+"inurl:" Put the desired topic you are interested in after "inurl:", and any websites with that specific topic in the URL will come up. 
 
-"intext:" 
+"intext:" Put the desired word(s) you are searching for after "intext:", and any websites that have those word(s) in it anywhere will result. 
 ```
-
-
- Google’s incredible web crawler enables dorking. A web crawler, also known as a "bot", is a program that is made with the intention of browsing the internet. Every web browser has one, but they are not all made the same. By dorking, information can be found on web pages that wouldn’t normally be seen with basic queries. Some of this information includes the following: 
+Google’s incredible web crawler enables dorking. A web crawler, also known as a "bot", is a program that is made with the intention of browsing the internet. Every web browser has one, but they are not all made the same. By dorking, information can be found on web pages that wouldn’t normally be seen with basic queries. Some of this information includes the following: 
 
 * Usernames and passwords 
 * Email address lists
