@@ -4,7 +4,6 @@
 Johnny Long is considered to be one of the first pioneers to exploit the google search engine. In 2002, he started to use google dork queries in order to find hidden files on unsecure websites. Also known as a dork, it’s a custom query that utilizes the advanced search operators to the searcher’s advantage.
 
 ```
-
 e.g.
 
 Some common advanced google search operators: 
@@ -14,7 +13,6 @@ Some common advanced google search operators:
 "inurl:" 
 
 "intext:" 
-
 ```
 
 
@@ -30,9 +28,7 @@ Some common advanced google search operators:
 In the wrong hands, this information can cause serious harm 
 ## Dangers
 Hackers use this information for different illegal activities including selling the info to other criminals for money. In order to deny access to a web crawler's suspicious requests, the robots.txt file has to be configured properly. This is a simple fix, but it can be very time consuming for a small company/hobbyist to learn how to configure it in the correct format. 
-
 ```
-
 e.g.
 
 In your robots.txt file for your website, type this to block reputable web crawlers from accessing sensitive/important images.
@@ -41,7 +37,6 @@ User-agent: Googlebot
 Disallow:  /images/"nameofimage"."imagefiletype" 
 
 You can use [Google's informative article](https://developers.google.com/search/docs/crawling-indexing/robots/intro) to help further setup your robots.txt file configuration.
-
 ```
 Although, there are some web crawler bots that will completely ignore these robots.txt commands. Web crawlers that are used for malicious intent can be referred to as "Bad bots". It is usually intentional if someone is utilizing a web crawler that doesn't comply with the robots.txt file for dorking purposes.  
 ### Bad bots
