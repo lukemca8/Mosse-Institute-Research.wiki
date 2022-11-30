@@ -36,6 +36,12 @@ Disallow: /images/"nameofimage"."imagefiletype"
 ```
 Use [Google's informative article](https://developers.google.com/search/docs/crawling-indexing/robots/intro) to further help setup your robots.txt file configuration.
 
+* Metadata
+* Usernames and passwords
+* Email lists from excel sheets
+* Sensitive government documents
+
+
 Although, there are some web crawler bots that will completely ignore these robots.txt commands. Web crawlers that are used for malicious intent can be referred to as "Bad bots". It is usually intentional if someone is utilizing a web crawler that doesn't comply with the robots.txt file for dorking purposes.  
 ### Bad bots
 The following 
