@@ -13,3 +13,8 @@ Johnny Long is considered to be one of the first pioneers to exploit the google 
 In the wrong hands, this information can cause serious harm 
 ## Dangers
 Hackers use this information for different illegal activities including selling the info to other criminals for money.
+
+```
+User-agent: Googlebot-Image
+Disallow:  /images/dogs.jpg 
+```
