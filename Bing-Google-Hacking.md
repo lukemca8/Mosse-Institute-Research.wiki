@@ -18,10 +18,10 @@ Hackers use this information for different illegal activities including selling 
 
 e.g.
 
-In your robots.txt file, type this to block outside access from reputable web crawlers.
+In your robots.txt file for your website, type this to block reputable web crawlers from accessing sensitive/important images.
 
 User-agent: Googlebot-Image
-Disallow:  /images/dogs.jpg 
+Disallow:  /images/"nameofimage"."imagefiletype" 
 
 ```
 Although, there are some web crawler bots that will completely ignore these robots.txt commands. Web crawlers that are used for malicious intent can be referred to as "Bad bots". It is usually intentional if someone is utilizing a web crawler that doesn't comply with the robots.txt file for dorking purposes.  
