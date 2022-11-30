@@ -15,6 +15,7 @@ In the wrong hands, this information can cause serious harm
 Hackers use this information for different illegal activities including selling the info to other criminals for money.
 
 ```
+e.g.
 User-agent: Googlebot-Image
 Disallow:  /images/dogs.jpg 
 ```
