@@ -24,5 +24,6 @@ User-agent: Googlebot-Image
 Disallow:  /images/dogs.jpg 
 
 ```
-Although, there are some web crawler bots that will completely ignore these robots.txt commands. This is due to several reasons, but it is usually intentional if someone is using a web crawler that doesn't comply with the robots.txt file for dorking purposes. 
+Although, there are some web crawler bots that will completely ignore these robots.txt commands. Web crawlers that are used for malicious intent can be referred to as "Bad bots". This is due to several reasons, and it is usually intentional if someone is using a web crawler that doesn't comply with the robots.txt file for dorking purposes.  
 ### Bad bots
+
