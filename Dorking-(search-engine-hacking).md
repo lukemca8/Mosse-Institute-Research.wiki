@@ -29,7 +29,7 @@ Hackers use this information for different illegal activities including selling 
 ```
 e.g.
 
-In your robots.txt file for your website, type this to block reputable web crawlers from accessing sensitive/important images.
+In your robots.txt file for your website, type this to block reputable web crawlers from accessing a sensitive/important image.
 
 User-agent: Googlebot
 Disallow:  /images/"nameofimage"."imagefiletype" 
