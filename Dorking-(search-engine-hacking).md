@@ -25,7 +25,7 @@ Google’s incredible web crawler enables dorking. A web crawler, also known as 
 
 In the wrong hands, this information can cause serious harm for websites that are not properly setup. 
 ## Dangers
-Hackers use this information for different illegal activities including selling the info to other criminals for money. In order to deny access to a web crawler's suspicious requests, the robots.txt file has to be configured properly. This is a simple fix, but it can be very time consuming for a small company/hobbyist to learn how to configure it in the correct format. 
+Hackers use this information for different illegal activities including selling the info to other criminals for money. In order to deny access to a web crawler's suspicious requests, the robots.txt file has to be configured properly. The problem is, it can very time consuming for a small company/hobbyist to learn how to configure it in the correct format. 
 ```
 e.g.
 
