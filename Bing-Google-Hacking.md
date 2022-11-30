@@ -15,7 +15,10 @@ In the wrong hands, this information can cause serious harm
 Hackers use this information for different illegal activities including selling the info to other criminals for money. In order to deny access to a web crawler's suspicious requests, the robots.txt file has to be configured properly.
 
 ```
+e.g.
+
 In your robots.txt file, type this to block outside access from reputable web crawlers.
+
 User-agent: Googlebot-Image
 Disallow:  /images/dogs.jpg 
 ```
