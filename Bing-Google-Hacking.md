@@ -1,7 +1,22 @@
 ### IN PROGRESS...
 # Google and Bing Dorking 
 ## Introduction 
-Johnny Long is considered to be one of the first pioneers to exploit the google search engine. In 2002, he started to use google dork queries in order to find hidden files on unsecure websites. Also known as a dork, it’s a custom query that utilizes the advanced search operators to the searcher’s advantage. Google’s incredible web crawler enables dorking. A web crawler, also known as a "bot", is a program that is made with the intention of browsing the internet. Every web browser has one, but they are not all made the same. By dorking, information can be found on web pages that wouldn’t normally be seen with basic queries. Some of this information includes the following: 
+Johnny Long is considered to be one of the first pioneers to exploit the google search engine. In 2002, he started to use google dork queries in order to find hidden files on unsecure websites. Also known as a dork, it’s a custom query that utilizes the advanced search operators to the searcher’s advantage.
+
+```
+
+e.g.
+
+Some common advanced search operators: 
+
+"filetype:" this will search for web pages that have a specific file that you put after 
+"inurl:" 
+"intext:" 
+
+
+
+
+ Google’s incredible web crawler enables dorking. A web crawler, also known as a "bot", is a program that is made with the intention of browsing the internet. Every web browser has one, but they are not all made the same. By dorking, information can be found on web pages that wouldn’t normally be seen with basic queries. Some of this information includes the following: 
 
 * Usernames and passwords 
 * Email address lists
