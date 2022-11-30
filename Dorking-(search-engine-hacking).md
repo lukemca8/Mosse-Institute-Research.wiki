@@ -32,7 +32,7 @@ e.g.
 In your robots.txt file for your website, type this to block reputable web crawlers from accessing a sensitive/important image.
 
 User-agent: Googlebot
-Disallow:  /images/"nameofimage"."imagefiletype" 
+Disallow: /images/"nameofimage"."imagefiletype" 
 ```
 Use [Google's informative article](https://developers.google.com/search/docs/crawling-indexing/robots/intro) to further help setup your robots.txt file configuration.
 
