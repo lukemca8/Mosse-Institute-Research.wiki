@@ -25,3 +25,4 @@ Disallow:  /images/dogs.jpg
 
 ```
 Although, there are some web crawler bots that will completely ignore these robots.txt commands. This is due to several reasons, but it is usually intentional if someone is using a web crawler that doesn't comply with the robots.txt file for dorking purposes. 
+### Bad bots
