@@ -7,13 +7,15 @@ Johnny Long is considered to be one of the first pioneers to exploit the google 
 
 e.g.
 
-Some common advanced search operators: 
+Some common advanced google search operators: 
 
-"filetype:" this will search for web pages that have a specific file that you put after 
+"filetype:" Put the desired file type after "filetype:" to search the web
+  
 "inurl:" 
+
 "intext:" 
 
-
+```
 
 
  Google’s incredible web crawler enables dorking. A web crawler, also known as a "bot", is a program that is made with the intention of browsing the internet. Every web browser has one, but they are not all made the same. By dorking, information can be found on web pages that wouldn’t normally be seen with basic queries. Some of this information includes the following: 
