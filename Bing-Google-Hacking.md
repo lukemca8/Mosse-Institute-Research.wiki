@@ -9,5 +9,6 @@ Johnny Long is considered to be one of the first pioneers to exploit the google 
 * Personally identifiable information
 * Personally identifiable financial information
 * Website vulnerabilities
-
-The hackers use this information for different illegal activities including selling the info to other criminals for money.
+In the wrong hands, this information can cause serious harm 
+## Dangers
+Hackers use this information for different illegal activities including selling the info to other criminals for money.
