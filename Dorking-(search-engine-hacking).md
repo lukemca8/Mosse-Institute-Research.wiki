@@ -1,5 +1,5 @@
 ### IN PROGRESS...
-# Google and Bing Dorking 
+# Dorking 
 ## Introduction 
 Johnny Long is considered to be one of the first pioneers to exploit the google search engine. In 2002, he started to use google dork queries in order to find hidden files on unsecure websites. Also known as a dork, it’s a custom query that utilizes the advanced search operators to the searcher’s advantage.
 
