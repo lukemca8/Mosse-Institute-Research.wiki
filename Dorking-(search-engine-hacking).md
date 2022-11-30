@@ -36,6 +36,21 @@ Disallow: /images/"nameofimage"."imagefiletype"
 ```
 Use [Google's informative article](https://developers.google.com/search/docs/crawling-indexing/robots/intro) to further help setup your robots.txt file configuration.
 
+
+
+
+Although, there are some web crawler bots that will completely ignore these robots.txt commands. Web crawlers that are used for malicious intent can be referred to as "Malicious bots". It is usually intentional if someone is utilizing a web crawler that doesn't comply with the robots.txt file for dorking purposes.  
+### Malicious bots:
+The following web crawlers are considered to be malicious bots:  
+
+* DotBot
+* SEMrushBot 
+* AhrefsBot 
+* Majestic 
+* PetalBot
+
+These malicious bots can access the following information if you don't have a firewall on your website (talk more about the firewall and prevention for malicious bots this too in a section on how to prevent malicious bots) 
+
 * Metadata 
 
 If a hacker gains access to your pictures, they will most likely look into the metadata attached to it. Metadata data can expose a lot of personal information including your name, contact information, and possibly the location of where the picture was taken. If you want to learn more about the metadata in pictures and how to remove it from pictures, use this [article](https://expertphotography.com/metadata-exif-iptc-xmp/) for help. Be sure that you’ve removed any metadata in pictures before uploading them to your website.
@@ -44,12 +59,5 @@ If a hacker gains access to your pictures, they will most likely look into the m
 * Email lists from excel sheets
 * Sensitive government documents
 
-
-Although, there are some web crawler bots that will completely ignore these robots.txt commands. Web crawlers that are used for malicious intent can be referred to as "Bad bots". It is usually intentional if someone is utilizing a web crawler that doesn't comply with the robots.txt file for dorking purposes.  
-### Bad bots:
-The following 
-
-
-These bad bots can access the following information if you don't have a firewall on your website (talk more about the firewall and prevention for bad bots this too in a section on how to prevent bad bots) 
 
 ### Preventions:
