@@ -49,8 +49,7 @@ The following web crawlers are considered to be malicious bots:
 * Majestic 
 * PetalBot
 
-These malicious bots can access the following information if you don't have a firewall on your website (talk more about the firewall and prevention for malicious bots this too in a section on how to prevent malicious bots) 
-
+These malicious bots can access the following information if you don't have a firewall on your website by ignoring your robots.txt file.
 * Metadata 
 
 If a hacker gains access to your pictures, they will most likely look into the metadata attached to it. Metadata data can expose a lot of personal information including your name, contact information, and possibly the location of where the picture was taken. If you want to learn more about the metadata in pictures and how to remove it from pictures, use this [article](https://expertphotography.com/metadata-exif-iptc-xmp/) for help. Be sure that you’ve removed any metadata in pictures before uploading them to your website.
