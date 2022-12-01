@@ -53,15 +53,15 @@ These malicious bots can access the following information if you don't have a fi
 
 ***
 
-* Metadata 
+* Metadata: 
 
 If a hacker gains access to your pictures, they will most likely look into the metadata attached to it. Metadata data can expose a lot of personal information including your name, contact information, and possibly the location of where the picture was taken. If you want to learn more about the metadata in pictures and how to remove it from pictures, use this [article](https://expertphotography.com/metadata-exif-iptc-xmp/) for help. Be sure that you’ve removed any metadata in pictures before uploading them to your website.
 
-* Usernames and passwords
+* Usernames and passwords:
 
 (filler)
 
-* Email lists from excel sheets
+* Email lists from excel sheets:
 
 Massive email lists can be easily found using the advanced search operator: 
 ```
@@ -69,7 +69,7 @@ filetype:xls inurl:"email.xls"
 ```
 Email spammers can use these excel files to grow their arsenal for fishing attacks. They could also sell email lists on the [dark web](https://www.csoonline.com/article/3249765/what-is-the-dark-web-how-to-access-it-and-what-youll-find.html).
 
-* Sensitive government documents
+* Sensitive government documents:
 
 (filler)
 
