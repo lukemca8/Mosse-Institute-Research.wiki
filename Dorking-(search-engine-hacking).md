@@ -60,7 +60,11 @@ If a hacker gains access to your pictures, they will most likely look into the m
 
 * Email lists from excel sheets
 
-(filler)
+Massive email lists can be easily found using the advanced search operator: 
+```
+filetype:xls inurl:"email.xls"
+```
+Email spammers can use these excel files to grow their arsenal for fishing attacks. They could also sell email lists on the [dark web](https://www.csoonline.com/article/3249765/what-is-the-dark-web-how-to-access-it-and-what-youll-find.html).
 
 * Sensitive government documents
 
