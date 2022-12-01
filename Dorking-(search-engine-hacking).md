@@ -67,5 +67,5 @@ Massive email lists can be easily found. Email spammers can use these excel file
 
 ***
 
-### Preventions:
+## Preventions:
 If you don't have a web application firewall (WAF) on your website, then malicious bots can go straight through it without contest, and access any sensitive information that is "hidden" (talk more about preventions and how the firewall works)
