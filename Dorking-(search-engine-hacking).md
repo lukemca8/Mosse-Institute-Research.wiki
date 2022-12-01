@@ -56,8 +56,17 @@ These malicious bots can access the following information if you don't have a fi
 If a hacker gains access to your pictures, they will most likely look into the metadata attached to it. Metadata data can expose a lot of personal information including your name, contact information, and possibly the location of where the picture was taken. If you want to learn more about the metadata in pictures and how to remove it from pictures, use this [article](https://expertphotography.com/metadata-exif-iptc-xmp/) for help. Be sure that you’ve removed any metadata in pictures before uploading them to your website.
 
 * Usernames and passwords
+
+(filler)
+
 * Email lists from excel sheets
+
+(filler)
+
 * Sensitive government documents
+
+(filler)
 
 
 ### Preventions:
+If you don't have a web application firewall (WAF) on your website, then malicious bots can go straight through it without contest, and access any sensitive information that is "hidden" (talk more about preventions and how the firewall works)
