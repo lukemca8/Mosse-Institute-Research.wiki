@@ -59,7 +59,7 @@ If a hacker gains access to your pictures, they will most likely look into the m
 
 * Usernames and passwords:
 
-Usernames and passwords can be sold on the dark web, as well be used for other malicious intent. 
+Usernames and passwords can be sold on the dark web, and can be used for other malicious intent. 
 
 * Email lists from excel sheets:
 
