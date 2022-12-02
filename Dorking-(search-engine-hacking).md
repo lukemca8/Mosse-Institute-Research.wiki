@@ -73,3 +73,22 @@ Since malicious bots can go straight through the robots.txt file, you should alw
 
 ## Conclusion:
 Web crawlers have been around since 1994, beginning with the original [WebCrawler](http://www.thinkpink.com/bp/WebCrawler/WWW94.html). It started off innocently as a way to efficiently browse the web, but as time went on, internet users found a way to utilize web crawlers as a way to perform malicious activities. Currently, there has been a significant rise in malicious bot attacks on E-commerce. A 106% rise of bot attacks in the past year shows how important it is to spread awareness of malicious bots and what they do. These bots can steal credit card information and log in credentials from databases on E-commerce sites. It has become increasingly important in today's day of age to secure any potential vulnerabilities on your website. This includes using a WAF, properly configuring your robots.txt file, password-protecting your files, adding CAPTCHAs, and hiring a security consultant if it comes down to it.
+
+## References: 
+Awati, R., &amp; Wigmore, I. (2022, September 23). What is a google dork query and how to protect yourself? WhatIs.com. Retrieved December 2, 2022, from https://www.techtarget.com/whatis/definition/Google-dork-query 
+
+Eaton, B. (2022, August 19). Web crawlers - top 10 most popular. KeyCDN. Retrieved December 2, 2022, from https://www.keycdn.com/blog/web-crawlers 
+
+Google. (2022, November 22). Introduction to robots.txt. Google. Retrieved December 2, 2022, from https://developers.google.com/search/docs/crawling-indexing/robots/intro 
+
+Google. (2022, September 16). Remove images hosted on your site from search results. Google. Retrieved December 2, 2022, from https://developers.google.com/search/docs/crawling-indexing/prevent-images-on-your-page 
+
+Guccione, D. (2021, July 1). What is the dark web? how to access it and what you'll find. CSO Online. Retrieved December 2, 2022, from https://www.csoonline.com/article/3249765/what-is-the-dark-web-how-to-access-it-and-what-youll-find.html 
+
+Harnish, B. (2022, January 28). An seo guide to google advanced search operators. Search Engine Journal. Retrieved December 2, 2022, from https://www.searchenginejournal.com/google-search-operators-commands/215331/#close 
+
+Kusters, R. (2022, May 10). How to tackle Bad Bots in online retail. Spiceworks. Retrieved December 2, 2022, from https://www.spiceworks.com/it-security/vulnerability-management/guest-article/how-to-tackle-bad-bots-in-online-retail/ 
+
+Long, J. (n.d.). Welcome to the Google Hacking Database (GHDB)! Google hacking database. Retrieved December 2, 2022, from https://web.archive.org/web/20070301193840/http://johnny.ihackstuff.com/ghdb.php 
+
+RoddyT3ch. (2022, January 12). Advanced searching with google dorking. Medium. Retrieved December 2, 2022, from https://systemweakness.com/advanced-searching-with-google-dorking-ca2a34f975f3  
