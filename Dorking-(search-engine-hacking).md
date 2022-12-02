@@ -72,4 +72,4 @@ Massive email lists can be found easily. Email spammers can use these excel file
 If you don't have a web application firewall (WAF) on your website, then malicious bots can go straight through it without contest, and access any sensitive information that is "hidden" A WAF acts as a filter for incoming web traffic on a website. So when the WAF detects a malicious bot or an attack, it denies its access to the website. You can also whitelist any known malicious web crawlers from indexing your website.
 
 ## Conclusion:
-Web crawlers have been around since 1994, beginning with the original [WebCrawler](http://www.thinkpink.com/bp/WebCrawler/WWW94.html) 
+Web crawlers have been around since 1994, beginning with the original [WebCrawler](http://www.thinkpink.com/bp/WebCrawler/WWW94.html). It started off innocently, but as time went on, internet users found a way to utilize web crawlers as a way to perform malicious activities.
