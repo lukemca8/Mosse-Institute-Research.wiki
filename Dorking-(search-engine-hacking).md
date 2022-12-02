@@ -39,7 +39,10 @@ Use [Google's informative article](https://developers.google.com/search/docs/cra
 
 
 
-Although, there are some web crawler bots that will completely ignore these robots.txt commands. Web crawlers that are used for malicious intent can be referred to as "malicious bots" or "bad bots". It is usually intentional if someone is utilizing a web crawler that doesn't comply with the robots.txt file for dorking purposes.  
+Although, there are some web crawler bots that will completely ignore these robots.txt commands. Web crawlers that are used for malicious intent can be referred to as "malicious bots" or "bad bots". It is usually intentional if someone is utilizing a web crawler that doesn't comply with the robots.txt file for dorking purposes.
+
+***
+  
 ### Malicious bots:
 The following web crawlers are considered to be malicious bots:  
 
@@ -50,8 +53,6 @@ The following web crawlers are considered to be malicious bots:
 * PetalBot
 
 These malicious bots can access the following information if you don't have a firewall on your website by ignoring your robots.txt file:
-
-***
 
 * Metadata: 
 
