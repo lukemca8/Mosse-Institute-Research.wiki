@@ -52,7 +52,7 @@ The following web crawlers are considered to be malicious bots:
 * Majestic 
 * PetalBot
 
-These malicious bots can access the following information if you don't have a firewall on your website by ignoring your robots.txt file:
+These malicious bots can access the following information if you don't have a firewall on your website:
 
 * Metadata: 
 
