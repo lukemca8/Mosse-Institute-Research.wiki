@@ -12,7 +12,7 @@ Some common advanced google search operators:
   
 "inurl:" Put the desired topic you are interested in after "inurl:", and any websites with that specific topic in the URL will come up. 
 
-"intext:" Put the desired word(s) you are searching for after "intext:", and any websites that have those word(s) in it anywhere will result. 
+"intext:" Put the desired word(s) you are searching for after "intext:", and any websites that have those word(s) anywhere on the page will result. 
 ```
 Google’s incredible web crawler enables dorking. A web crawler, also known as a "bot", is a program that is made with the intention of browsing the internet. Every web browser has one, but they are not all made the same. By dorking, information can be found on web pages that wouldn’t normally be seen with basic queries. Some of this information includes the following: 
 
